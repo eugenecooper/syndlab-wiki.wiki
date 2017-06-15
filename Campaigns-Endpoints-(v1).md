@@ -258,7 +258,7 @@ _Get all fields required to finalize specified campaign_
 
     `image_bookmark=[file]` _<sub>(for campaigns containing accounts with type of "bookmark")</sup>_   
     
-    `video_embed_blog=['string']` _<sub>(for campaigns containing accounts with type of "blog")</sup>_     
+    `video_embed_blog=[string]` _<sub>(for campaigns containing accounts with type of "blog")</sup>_     
 
     `content_photo=[string]` _<sub>(for campaigns containing accounts with type of "photo")</sup>_   
 
