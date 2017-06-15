@@ -249,7 +249,7 @@ _Get all fields required to finalize specified campaign_
 
     `url_bookmark=[string]` _<sub>(for campaigns containing accounts with type of "bookmark")</sup>_    
     
-
+    `file_photo=[file]` _<sub>(for campaigns containing accounts with type of "photo")</sup>_   
 
     ##### Optional:    
     `starts_at=[datetime]` _<sub>(no need to use it if you want campaign to start right away)</sup>_    
@@ -258,8 +258,9 @@ _Get all fields required to finalize specified campaign_
 
     `image_bookmark=[file]` _<sub>(for campaigns containing accounts with type of "bookmark")</sup>_   
     
-    `video_embed_blog` _<sub>(for campaigns containing accounts with type of "blog")</sup>_     
+    `video_embed_blog=['string']` _<sub>(for campaigns containing accounts with type of "blog")</sup>_     
 
+    `content_photo=[string]` _<sub>(for campaigns containing accounts with type of "photo")</sup>_   
 
 * **Response Example:**
 
