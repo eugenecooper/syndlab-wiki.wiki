@@ -104,6 +104,70 @@
         }
     ]
 }
+``` 
+  
+#### Status
+----
+  _Get current status (check whether account is active) and details of specified account_   
+   
+
+
+* **URL**
+
+  /api/v1/accounts/:id/status
+
+* **Method:**
+
+  `GET`
+
+* **Data Params**
+ 
+   `None`
+
+* **Response Example:**
+
+  * **Code:** 200   
+    **Content:**   
+```json   
+{
+    "msg": "Account is active and ready for use",
+    "error": 0,
+    "data": {
+        "account": {
+            "id": 153,
+            "owner_id": 1,
+            "service_id": 27,
+            "name": "Instagram",
+            "post_to": null,
+            "login": "login",
+            "password": "password",
+            "secret": null,
+            "access_token": null,
+            "refresh_token": null,
+            "token_expires": null,
+            "is_active": 1,
+            "is_hidden": 0,
+            "created_at": "2017-06-14 18:11:43",
+            "updated_at": "2017-07-16 17:47:29",
+            "service": {
+                "id": 27,
+                "name": "Instagram",
+                "type": "photo",
+                "auth_type": "password",
+                "post_to_required": 0,
+                "post_to_type": null,
+                "is_active": 1,
+                "selfhosted": 0,
+                "private": 0,
+                "agency_only": 1,
+                "signup_url": null,
+                "updated_at": "2017-06-15 00:00:00",
+                "created_at": "2017-06-15 00:00:00"
+            }
+        },
+        "is_active": 1
+    }
+}
 ```
    
    
