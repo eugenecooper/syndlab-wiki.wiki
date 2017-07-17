@@ -60,6 +60,8 @@
 }
 ``` 
 
+***
+
 #### Services
 ----
   _Get a list of all services (account types) accessible for you_   
@@ -105,12 +107,13 @@
     ]
 }
 ``` 
-  
+ 
+***
+ 
 #### Status
 ----
   _Get current status (check whether account is active) and details of specified account_   
    
-
 
 * **URL**
 
@@ -167,6 +170,71 @@
         },
         "is_active": 1
     }
+}
+``` 
+
+***
+
+#### Create
+----
+  _Create a new account_ 
+   
+
+* **URL**
+
+  /api/v1/accounts/create
+
+* **Method:**
+
+  `POST`
+
+* **Data Params**
+ 
+    ##### Required:   
+   `name=[string]`    
+   `login=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_ . 
+   `password=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_   
+   `destination=[string]` _<sub>(currently applies only for Wordpress.org accounts)</sup>_           
+
+* **Response Examples:**
+
+  * **Code:** 201   
+    **Content:**   
+```json   
+{
+    "msg": "You account was successfully created and now requires browser authentication",
+    "error": 0,
+    "errors": [],
+    "data": {
+        "account": {
+            "name": "Test Account",
+            "service_id": "5",
+            "owner_id": 1,
+            "login": null,
+            "password": null,
+            "post_to": null,
+            "updated_at": "2017-07-16 22:31:52",
+            "created_at": "2017-07-16 22:31:52",
+            "id": 210,
+            "service": {
+                "id": 5,
+                "name": "YouTube",
+                "type": "video",
+                "auth_type": "oauth",
+                "post_to_required": 0,
+                "post_to_type": null,
+                "is_active": 1,
+                "selfhosted": 0,
+                "private": 0,
+                "agency_only": 0,
+                "signup_url": null,
+                "updated_at": "2017-03-31 14:57:36",
+                "created_at": "2017-02-12 00:00:00"
+            }
+        }
+    },
+    "is_oauth": 1,
+    "url": "http://syndlab.com/syndication/accounts/authenticate/x62IXGmnvyBSh1HkVjNRDeECz5LbroYOZatPdpFiKU38sx4wMJu9fTlQgq0W"
 }
 ```
    
