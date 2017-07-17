@@ -35,7 +35,7 @@
       "post_to": null,
       "login": null,
       "password": null,
-      "secret": "McwAS1tsdCK2ARjSq5YSjS4gQjEjVX5oEZaKwjc3r5ObI",
+      "secret": "FcwAS1tsdCK2ARjSq5YSjS4gQjEjVX5oEZaKwjc3r5ObI",
       "access_token": "2064670406-F3MQtVbfxsOzYjfwefzn9uCSqtbYgUnC1ju9hHC",
       "refresh_token": null,
       "token_expires": "2027-03-03 00:28:05",
@@ -49,7 +49,6 @@
         "auth_type": "oauth",
         "post_to_required": 0,
         "post_to_type": null,
-        "class": "App\\Engine\\Services\\Twitter",
         "is_active": 1,
         "selfhosted": 0,
         "updated_at": "2017-03-31 14:57:26",
@@ -290,6 +289,36 @@
         }
     }
 }
-```  
+```    
+  
+***
+ 
+#### Delete
+----
+  _Delete specified account_   
+   
+
+* **URL**
+
+  /api/v1/accounts/:id/delete
+
+* **Method:**
+
+  `GET`
+
+* **Data Params**
+ 
+   `None`
+
+* **Response Example:**
+
+  * **Code:** 200   
+    **Content:**   
+```json   
+{
+    "msg": "Your account was successfully deleted",
+    "error": 0
+}
+``` 
    
    
