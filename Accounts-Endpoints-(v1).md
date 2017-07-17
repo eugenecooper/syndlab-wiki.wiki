@@ -295,7 +295,7 @@
    
 #### Authenticate
 ----
-  _Request authentication link (that you can open in a browser and proceed with oauth) for specified account_   
+  _Request authentication link for specified account_   
    
 
 * **URL**
