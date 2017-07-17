@@ -256,9 +256,9 @@
 * **Data Params**
  
     ##### Optional:   
-   `name=[string]`    
-   `login=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_     
-   `password=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_   
+   `name=[string]` _<sub>(this is the only field you can edit for oauth accounts)</sup>_     
+   `login=[string]` _<sub>(for non oauth account only)</sup>_     
+   `password=[string]` _<sub>(for non oauth account only)</sup>_   
    `destination=[url]` _<sub>(currently applies only for Wordpress.org accounts)</sup>_           
 
 * **Response Examples:**
