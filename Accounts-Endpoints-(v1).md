@@ -194,7 +194,7 @@
    `name=[string]`    
    `login=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_     
    `password=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_   
-   `destination=[string]` _<sub>(currently applies only for Wordpress.org accounts)</sup>_           
+   `destination=[url]` _<sub>(currently applies only for Wordpress.org accounts)</sup>_           
 
 * **Response Examples:**
 
@@ -236,6 +236,60 @@
     "is_oauth": 1,
     "url": "http://syndlab.com/syndication/accounts/authenticate/x62IXGmnvyBSh1HkVjNRDeECz5LbroYOZatPdpFiKU38sx4wMJu9fTlQgq0W"
 }
-```
+``` 
+
+***
+
+#### Edit
+----
+  _Edit specified account_ 
+   
+
+* **URL**
+
+  /api/v1/accounts/:id/edit
+
+* **Method:**
+
+  `POST`
+
+* **Data Params**
+ 
+    ##### Optional:   
+   `name=[string]`    
+   `login=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_     
+   `password=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_   
+   `destination=[url]` _<sub>(currently applies only for Wordpress.org accounts)</sup>_           
+
+* **Response Examples:**
+
+  * **Code:** 201   
+    **Content:**   
+```json   
+{
+    "msg": "Account was successfully updated",
+    "error": 0,
+    "errors": [],
+    "data": {
+        "account": {
+            "id": 210,
+            "owner_id": 1,
+            "service_id": 5,
+            "name": "Test Account",
+            "post_to": null,
+            "login": null,
+            "password": null,
+            "secret": null,
+            "access_token": null,
+            "refresh_token": null,
+            "token_expires": null,
+            "is_active": 0,
+            "is_hidden": 0,
+            "created_at": "2017-07-16 22:31:52",
+            "updated_at": "2017-07-16 22:31:52"
+        }
+    }
+}
+```  
    
    
