@@ -1,4 +1,28 @@
+#### Account Creation Process
 
+***
+
+Account creation process consists of the following steps.   
+
+#### Step 1
+Use "services" endpoint to get a list of all services (account types) that you are allowed to create on SyndLab. Then store id of service you'd like to use for your new account. 
+
+#### Step 2   
+Create a new account using "create" endpoint below using "service_id" that you've got on the previous step.   
+If it's a password based account type you should also supply your "login" and "password", if it's Wordpress.org account you should supply "destination" field which is a URL of your blog.   
+If account uses oauth you don't need to supply anything except for the "name" and "service_id".   
+In response for oauth account creation you'll receive "url" which you should keep. 
+
+#### Step 3 (for oauth accounts only) 
+Open the url you've received on the previous step in a browser. You'll be redirected to selected service's oauth screen and will be asked to grant some permissions. Once permissions were granted you'll be redirected back.   
+If your account doesn't require selecting an additional destination to post to (e.g. Twitter) then you're done. Your account is active and ready for use.   
+If your accounts requires selecting an additional destination to post to (e.g. Facebook Pages) you will be redirected back to SyndLab where you'll be able to select this value. Once your selection is saved your accounts will become active and ready for use.   
+
+#### Tips
+- You can always use "status" endpoint to make sure that particular account is ready for syndication.   
+- In case if something went wrong with oauth process or you've lost the original "url" you can always request a new one with "authenticate" endpoint.
+
+*** 
 
 #### List
 ----
@@ -189,7 +213,8 @@
 
 * **Data Params**
  
-    ##### Required:   
+    ##### Required:  
+   `service_id=[int]` _<sub>(you can obtain it with "services" endpoint)</sup>_        
    `name=[string]`    
    `login=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_     
    `password=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_   
@@ -321,7 +346,9 @@
     "url": "http://syndlab.com/syndication/accounts/authenticate/x4PZ8sdFg2fGmvCo0hiDpaBMkRSHr6Ae7lJwK5x3QOb9uycE1nNUzWjqIYTt"
 }
 ``` 
- 
+   
+***  
+
 #### Delete
 ----
   _Delete specified account_   
