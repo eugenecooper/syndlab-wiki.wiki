@@ -291,7 +291,36 @@
 }
 ```    
   
-***
+***  
+   
+#### Authenticate
+----
+  _Request authentication link (that you can open in a browser and proceed with oauth) for specified account_   
+   
+
+* **URL**
+
+  /api/v1/accounts/:id/authenticate
+
+* **Method:**
+
+  `GET`
+
+* **Data Params**
+ 
+   `None`
+
+* **Response Example:**
+
+  * **Code:** 200   
+    **Content:**   
+```json   
+{
+    "msg": "Open url specified in response in browser to authenticate the account",
+    "error": 0,
+    "url": "http://syndlab.com/syndication/accounts/authenticate/x4PZ8sdFg2fGmvCo0hiDpaBMkRSHr6Ae7lJwK5x3QOb9uycE1nNUzWjqIYTt"
+}
+``` 
  
 #### Delete
 ----
