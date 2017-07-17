@@ -192,7 +192,7 @@
  
     ##### Required:   
    `name=[string]`    
-   `login=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_ . 
+   `login=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_     
    `password=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_   
    `destination=[string]` _<sub>(currently applies only for Wordpress.org accounts)</sup>_           
 
