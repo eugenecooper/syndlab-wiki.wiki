@@ -58,6 +58,52 @@
     }
   ]
 }
+``` 
+
+#### Services
+----
+  _Get a list of all services (account types) accessible for you_   
+   
+
+
+* **URL**
+
+  /api/v1/accounts/services
+
+* **Method:**
+
+  `GET`
+
+* **Data Params**
+ 
+   `None`
+
+* **Response Example:**
+
+  * **Code:** 200   
+    **Content:**   
+```json   
+{
+    "msg": "Ok",
+    "error": 0,
+    "services": [
+        {
+            "id": 1,
+            "name": "Facebook (Page)",
+            "type": "social",
+            "auth_type": "oauth",
+            "post_to_required": 1,
+            "post_to_type": "select",
+            "is_active": 1,
+            "selfhosted": 0,
+            "private": 0,
+            "agency_only": 0,
+            "signup_url": null,
+            "updated_at": "2017-07-17 02:07:57",
+            "created_at": "2017-02-12 00:00:00"
+        }
+    ]
+}
 ```
    
    
