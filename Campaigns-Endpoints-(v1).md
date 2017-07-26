@@ -262,9 +262,9 @@ _Get all fields required to finalize specified campaign_
 
     `content_photo=[string]` _<sub>(for campaigns containing accounts with type of "photo")</sup>_
  
-    `social_photo=[file]` _<sub>(for campaigns containing accounts with type of "social")</sup>_   
+    `fb_photo=[file]` _<sub>(for campaigns containing any Facebook accounts)</sup>_   
 
-    `social_video=[file]` _<sub>(for campaigns containing accounts with type of "social")</sup>_        
+    `fb_video=[file]` _<sub>(for campaigns containing any Facebook accounts)</sup>_        
 
 * **Response Example:**
 
