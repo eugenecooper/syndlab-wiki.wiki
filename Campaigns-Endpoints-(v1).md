@@ -262,9 +262,9 @@ _Get all fields required to finalize specified campaign_
 
     `content_photo=[string]` _<sub>(for campaigns containing accounts with type of "photo")</sup>_
  
-    `fb_photo=[file]` _<sub>(for campaigns containing any Facebook accounts)</sup>_   
+    `fb_photo=[file]` _<sub>(for campaigns containing any Facebook accounts, supplied photo will be attached to your post)</sup>_   
 
-    `fb_video=[file]` _<sub>(for campaigns containing any Facebook accounts)</sup>_        
+    `fb_video=[file]` _<sub>(for campaigns containing any Facebook accounts, supplied video will be attached to your post)</sup>_        
 
 * **Response Example:**
 
