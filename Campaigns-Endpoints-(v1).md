@@ -260,7 +260,11 @@ _Get all fields required to finalize specified campaign_
     
     `video_embed_blog=[string]` _<sub>(for campaigns containing accounts with type of "blog")</sup>_     
 
-    `content_photo=[string]` _<sub>(for campaigns containing accounts with type of "photo")</sup>_   
+    `content_photo=[string]` _<sub>(for campaigns containing accounts with type of "photo")</sup>_
+ 
+    `social_photo=[file]` _<sub>(for campaigns containing accounts with type of "social")</sup>_   
+
+    `social_video=[file]` _<sub>(for campaigns containing accounts with type of "social")</sup>_        
 
 * **Response Example:**
 
