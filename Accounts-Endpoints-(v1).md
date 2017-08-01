@@ -287,7 +287,7 @@ If your accounts requires selecting an additional destination to post to (e.g. F
 
 * **Response Examples:**
 
-  * **Code:** 201   
+  * **Code:** 200   
     **Content:**   
 ```json   
 {
