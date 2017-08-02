@@ -221,7 +221,8 @@ If your accounts requires selecting an additional destination to post to (e.g. F
    `destination=[url]` _<sub>(currently applies only for Wordpress.org accounts)</sup>_   
    
     ##### Optional:  
-   `redirect_url=[url]` _<sub>Location where you'd like to be redirected to in the end of the process</sup>_             
+   `redirect_url=[url]` _<sub>(location where you'd like to be redirected to in the end of the process)</sup>_             
+   
 
 * **Response Examples:**
 
@@ -337,7 +338,7 @@ If your accounts requires selecting an additional destination to post to (e.g. F
 * **Data Params**
  
     ##### Optional:  
-   `redirect_url=[url]` _<sub>Location where you'd like to be redirected to in the end of the process</sup>_ 
+   `redirect_url=[url]` _<sub>(location where you'd like to be redirected to in the end of the process)</sup>_ 
 
 * **Response Example:**
 
