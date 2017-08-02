@@ -218,7 +218,10 @@ If your accounts requires selecting an additional destination to post to (e.g. F
    `name=[string]`    
    `login=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_     
    `password=[string]` _<sub>(doesn't apply for oauth accounts)</sup>_   
-   `destination=[url]` _<sub>(currently applies only for Wordpress.org accounts)</sup>_           
+   `destination=[url]` _<sub>(currently applies only for Wordpress.org accounts)</sup>_   
+   
+    ##### Optional:  
+   `redirect_url=[url]` _<sub>Location where you'd like to be redirected to in the end of the process</sup>_             
 
 * **Response Examples:**
 
@@ -333,7 +336,8 @@ If your accounts requires selecting an additional destination to post to (e.g. F
 
 * **Data Params**
  
-   `None`
+    ##### Optional:  
+   `redirect_url=[url]` _<sub>Location where you'd like to be redirected to in the end of the process</sup>_ 
 
 * **Response Example:**
 
