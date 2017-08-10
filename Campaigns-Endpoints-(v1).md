@@ -96,7 +96,7 @@ _Fetches all campaigns that belongs to currently authorized user_
    `groups=[array]` _<sub>(array of group ids order of which represents tiers order, only applicable for `target=tiers`)</sup>_        
    
     ##### Optional:   
-   `ignore=[array]` _<sub>(skip accounts of specified type on campaign creation. Supports the following types video, social, blog, bookmark.)</sup>_    
+   `ignore=[array]` _<sub>(skip accounts of specified service types on campaign creation. Supports the following types: 'video', 'social', 'blog', 'bookmark', 'photo'.)</sup>_    
    `dripping=[per_day|days_total|weeks_total]`    
    `dripping_limit=[int]` _<sub>(not applicable for `dripping=per_day`)</sup>_  
    `dripping_limit_from=[int]` _<sub>(only applicable for `dripping=per_day`)</sup>_     
