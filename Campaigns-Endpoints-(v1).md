@@ -249,7 +249,9 @@ _Get all fields required to finalize specified campaign_
 
     `url_bookmark=[string]` _<sub>(for campaigns containing accounts with type of "bookmark")</sup>_    
     
-    `file_photo=[file]` _<sub>(for campaigns containing accounts with type of "photo")</sup>_ 
+    `file_photo=[file]` _<sub>(for campaigns containing accounts with type of "photo")</sup>_   
+   
+    `title_pdf=[string]` _<sub>(for campaigns containing accounts with type of "pdf")</sup>_ 
     
     `file_pdf=[file]` _<sub>(for campaigns containing accounts with type of "pdf")</sup>_      
 
