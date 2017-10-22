@@ -249,7 +249,9 @@ _Get all fields required to finalize specified campaign_
 
     `url_bookmark=[string]` _<sub>(for campaigns containing accounts with type of "bookmark")</sup>_    
     
-    `file_photo=[file]` _<sub>(for campaigns containing accounts with type of "photo")</sup>_   
+    `file_photo=[file]` _<sub>(for campaigns containing accounts with type of "photo")</sup>_ 
+    
+    `file_pdf=[file]` _<sub>(for campaigns containing accounts with type of "pdf")</sup>_      
 
     ##### Optional:    
     `starts_at=[datetime]` _<sub>(no need to use it if you want campaign to start right away)</sup>_    
