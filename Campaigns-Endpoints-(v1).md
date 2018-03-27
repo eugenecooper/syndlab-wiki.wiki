@@ -269,6 +269,9 @@ _Get all fields required to finalize specified campaign_
     `fb_photo=[file]` _<sub>(for campaigns containing any Facebook accounts, supplied photo will be attached to your post)</sup>_   
 
     `fb_video=[file]` _<sub>(for campaigns containing any Facebook accounts, supplied video will be attached to your post)</sup>_        
+     
+    `twitter_photo=[file]` _<sub>(for campaigns containing Twitter accounts, supplied photo will be attached to your post)</sup>_
+
 
 * **Response Example:**
 
